@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Flask Blog</title>
+</head>
+<body>
+
+<h1>My Flask Blog</h1>
+<a href="/new">Write a New Blog</a>
+<hr>
+
+{% if blogs %}
+    {% for blog in blogs %}
+        <h2>{{ blog.title }}</h2>
+        <p>{{ blog.content }}</p>
+        <hr>
+    {% endfor %}
+{% else %}
+    <p>No blogs yet. Be the first to write one!</p>
+{% endif %}
+
+</body>
+</html>
